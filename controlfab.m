@@ -41,8 +41,7 @@ while(z<z_max)
     T=T+dt;
 end
 T=T-dt;
-if(beta>=0.6945)
-    disp("tratto nullo")
+if(v(i)<1.5 && abs(Omega(p,q))>0.0001)
     Omega(p,q)
     while(abs(Omega(p,q))>0.0001)
         i=i+1;
@@ -72,4 +71,5 @@ pp=pp(1:i);
 
 
  
+
 
